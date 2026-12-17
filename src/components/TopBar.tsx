@@ -255,7 +255,7 @@ export const TopBar: React.FC<TopBarProps> = ({
       {/* Mobile / Tablet Overflow Sheet */}
       {mobileMenuOpen && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label="More tools and settings"
@@ -284,7 +284,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col gap-2.5">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col gap-2.5">
               <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                 <button
                   type="button"

@@ -38,13 +38,21 @@
 }
 
 @layer base {
-  html,
-  body {
+  html {
+    min-height: 100%;
     font-family: var(--font-sans);
     background-color: var(--surface-base);
     color: var(--text-primary);
-    overscroll-behavior-y: contain;
-    overscroll-behavior-x: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--surface-base);
+    color: var(--text-primary);
+    overflow-x: clip;
+    touch-action: pan-y;
     -webkit-tap-highlight-color: transparent;
   }
 
@@ -96,7 +104,11 @@
 
 .modal-scroll {
   -webkit-overflow-scrolling: touch;
-  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
+.modal-scroll > * {
+  flex-shrink: 0;
 }
 
 .no-scrollbar::-webkit-scrollbar {

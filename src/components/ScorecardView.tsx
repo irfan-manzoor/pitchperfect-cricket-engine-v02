@@ -380,7 +380,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
           </span>
         </div>
 
-        <div className="max-h-[480px] overflow-auto modal-scroll">
+        <div className="overflow-x-auto lg:max-h-[480px] lg:overflow-y-auto">
           <table className="w-full text-sm">
             <thead>
               <tr className="sticky top-0 z-10 bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-bold uppercase tracking-wider text-[#64748B]">
@@ -509,7 +509,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
             Max {inn.maxOversPerBowler} overs / bowler
           </span>
         </div>
-        <div className="max-h-[460px] overflow-auto modal-scroll">
+        <div className="overflow-x-auto lg:max-h-[460px] lg:overflow-y-auto">
           <table className="w-full text-sm">
             <thead>
               <tr className="sticky top-0 z-10 bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-bold uppercase tracking-wider text-[#64748B]">
@@ -756,7 +756,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
 
       {/* Close Innings Modal */}
       {showCloseInningsModal && onCloseInnings && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -770,7 +770,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569]">
                 Current score:{' '}
                 <strong className="font-mono text-[#1E293B]">
@@ -837,7 +837,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
 
       {/* End Match Modal */}
       {showEndMatchModal && onEndMatch && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#E14B5A] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -851,7 +851,7 @@ export const ScorecardView: React.FC<ScorecardViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="grid grid-cols-2 gap-2">
                 <button
                   type="button"

@@ -239,7 +239,7 @@ export const BallByBallTimeline: React.FC<BallByBallTimelineProps> = ({
       )}
 
       {/* Over-by-Over Grouped Deliveries */}
-      <div className="flex-1 min-h-0 overflow-y-auto modal-scroll lg:max-h-[760px] divide-y divide-[#E2E8F0]">
+      <div className="lg:flex-1 lg:min-h-0 lg:overflow-y-auto lg:max-h-[760px] divide-y divide-[#E2E8F0]">
         {oversNewestFirst.length === 0 ? (
           <div className="py-12 px-4 text-center flex flex-col items-center gap-3 bg-white">
             <SahirEmblem className="w-8 h-8 opacity-45" />

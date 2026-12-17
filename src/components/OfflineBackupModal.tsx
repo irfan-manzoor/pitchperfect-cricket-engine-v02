@@ -128,7 +128,7 @@ export const OfflineBackupModal: React.FC<OfflineBackupModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Backup and Restore Offline Data"
@@ -151,7 +151,7 @@ export const OfflineBackupModal: React.FC<OfflineBackupModalProps> = ({
           </button>
         </div>
 
-        <div className="flex-1 min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4 text-xs overflow-y-auto modal-scroll">
+        <div className="flex-auto min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4 text-xs overflow-y-auto modal-scroll">
           <div className="p-3.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl flex flex-col gap-2">
             <div className="flex items-center justify-between gap-2">
               <span className="text-[#64748B]">Primary Local Database</span>

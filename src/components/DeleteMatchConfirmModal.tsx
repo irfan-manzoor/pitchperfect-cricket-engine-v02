@@ -72,7 +72,7 @@ export const DeleteMatchConfirmModal: React.FC<DeleteMatchConfirmModalProps> = (
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Confirm Delete Match"
@@ -110,7 +110,7 @@ export const DeleteMatchConfirmModal: React.FC<DeleteMatchConfirmModalProps> = (
         </header>
 
         {/* Body */}
-        <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-4 flex flex-col gap-3.5">
+        <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-4 flex flex-col gap-3.5">
           {/* Match Summary Card */}
           <section className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden">
             <div className="px-3.5 py-2 bg-[#ECEFF3] border-b border-[#E2E8F0] flex items-center justify-between gap-2">

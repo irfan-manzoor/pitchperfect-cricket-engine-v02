@@ -579,7 +579,7 @@ export const QuickMatchView: React.FC<QuickMatchViewProps> = ({
   };
 
   return (
-    <div className="min-h-[100dvh] bg-[#F4F6F9] text-[#1E293B] flex flex-col overflow-x-clip">
+    <div className="flex-1 bg-[#F4F6F9] text-[#1E293B] flex flex-col">
       {/* Dedicated Screen Header Bar (#184285) */}
       <header className="sticky top-0 z-30 bg-[#184285] text-white border-b border-[#12336B] shadow-sm pt-[env(safe-area-inset-top)]">
         <div className="max-w-5xl mx-auto h-14 px-3 sm:px-6 flex items-center justify-between gap-3">
@@ -1666,7 +1666,7 @@ export const QuickMatchView: React.FC<QuickMatchViewProps> = ({
       {/* Player Quick-Action Sheet (Screen 2 ⋮ Menu) */}
       {actionSheetPlayer && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label={`Actions for ${actionSheetPlayer.name}`}
@@ -1691,7 +1691,7 @@ export const QuickMatchView: React.FC<QuickMatchViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3">
+            <div className="flex-auto min-h-0 p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3">
               {/* Role Assignment Buttons */}
               <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                 <button

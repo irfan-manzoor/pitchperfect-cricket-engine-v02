@@ -1799,7 +1799,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Confirm Delivery (when appSettings.confirmBalls is ON) */}
       {pendingConfirmPayload && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-sm max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">Confirm Delivery?</h3>
@@ -1811,7 +1811,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="p-3 bg-[#F4F6F9] border border-[#E2E8F0] rounded-xl text-sm font-bold text-[#1E293B]">
                 {describePendingDelivery(pendingConfirmPayload)}
               </div>
@@ -1844,7 +1844,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
       {/* Modal: Fast 8-Zone Wagon Wheel Picker */}
       {showShotWheelModal && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           onClick={() => handleCloseShotWheelModal(true)}
           role="dialog"
           aria-modal="true"
@@ -1888,7 +1888,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-4 sm:p-5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col items-center gap-3">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-4 sm:p-5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col items-center gap-3">
               {pendingWheelDelivery ? (
                 <>
                   <ShotZoneWheel
@@ -1953,7 +1953,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: + Runs (5 / 7 / Overthrows) */}
       {showPlusRunsModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-md max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 pt-4 pb-3 border-b border-[#E2E8F0] flex items-center justify-between">
               <h3 className="font-display text-base font-bold text-[#1E293B]">
@@ -1967,7 +1967,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="grid grid-cols-3 gap-2.5">
                 {[5, 7, 8].map((r) => (
                   <button
@@ -2012,7 +2012,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Extras (Wd, NB, B, LB, Penalty) */}
       {extraModalType && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-lg max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 pt-4 pb-3 border-b border-[#E2E8F0] flex items-center justify-between gap-2">
               <h3 className="font-display text-base font-bold text-[#1E293B] truncate">
@@ -2034,7 +2034,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
 
             {extraModalType === 'wide' && (
               <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
@@ -2239,7 +2239,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Bowler Selection (Blocking Consecutive Overs & Quota Limits) */}
       {showBowlerModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-lg max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <div>
@@ -2257,7 +2257,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll">
+            <div className="flex-auto min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll">
               <div className="divide-y divide-[#E2E8F0] border border-[#E2E8F0] rounded-xl bg-white overflow-hidden">
                 {inn.bowlers.map((bw) => {
                   const disabled = !bw.canBowlNextOver;
@@ -2305,7 +2305,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Retire Batter */}
       {showRetireModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-md max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">Retire Batter</h3>
@@ -2318,7 +2318,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="grid grid-cols-2 gap-2">
                 {(
                   [
@@ -2389,7 +2389,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: DLS / Revised Target */}
       {showDlsModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-md max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">DLS / Revised Target</h3>
@@ -2402,7 +2402,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <label className="flex items-center justify-between p-3 bg-[#F4F6F9] border border-[#E2E8F0] rounded-xl cursor-pointer">
                 <span className="text-xs font-semibold text-[#1E293B]">
                   Enable DLS Override (2nd Innings)
@@ -2484,7 +2484,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Impact / Substitute Player */}
       {showSubModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-md max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">Activate Impact / Substitute</h3>
@@ -2496,7 +2496,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               {[inn.battingTeam, inn.bowlingTeam].map((t) =>
                 (t.substitutes ?? []).length > 0 ? (
                   <div key={t.id} className="flex flex-col gap-2">
@@ -2535,7 +2535,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Modal: Edit Active Batters */}
       {showBattersModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-md max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">Select Batters at Crease</h3>
@@ -2547,7 +2547,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="flex flex-col gap-3 text-xs">
                 <label className="flex flex-col gap-1">
                   <span className="text-[#64748B] font-semibold">Striker *</span>
@@ -2715,7 +2715,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Confirmation: Start 2nd Innings / Super Over Chase */}
       {confirmStartNextModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -2731,7 +2731,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569] leading-relaxed">
                 {inn.battingTeam.shortCode} finished on{' '}
                 <strong className="text-[#1E293B] font-mono">
@@ -2766,7 +2766,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Confirmation: End Innings Early */}
       {showEndInningsModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -2780,7 +2780,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569]">
                 Current score:{' '}
                 <span className="font-mono font-bold text-[#1E293B]">
@@ -2847,7 +2847,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Confirmation: Split Tie Points */}
       {confirmSplitTieModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -2861,7 +2861,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569] leading-relaxed">
                 This finalizes the match as a Tie without playing a Super Over and awards 1 point each in tournament standings. Undo remains available.
               </p>
@@ -2891,7 +2891,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
 
       {/* Confirmation: Finish / Abandon Match */}
       {showFinishMatchModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#E14B5A] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -2905,7 +2905,7 @@ export const ScoringConsoleView: React.FC<ScoringConsoleViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <div className="grid grid-cols-2 gap-2">
                 <button
                   type="button"

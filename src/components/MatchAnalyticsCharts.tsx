@@ -278,7 +278,7 @@ export const MatchAnalyticsCharts: React.FC<MatchAnalyticsChartsProps> = ({
       </div>
 
       {/* Interactive SVG Plot */}
-      <div className="bg-white border border-[#E2E8F0] rounded-xl p-2 sm:p-3 overflow-x-auto modal-scroll">
+      <div className="bg-white border border-[#E2E8F0] rounded-xl p-2 sm:p-3 overflow-x-auto">
         <svg
           viewBox={`0 0 ${W} ${H}`}
           className="w-full min-w-[540px] h-auto select-none"

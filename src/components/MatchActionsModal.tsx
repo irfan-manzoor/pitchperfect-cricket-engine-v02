@@ -132,7 +132,7 @@ export const MatchActionsModal: React.FC<MatchActionsModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Match Actions"
@@ -158,7 +158,7 @@ export const MatchActionsModal: React.FC<MatchActionsModalProps> = ({
           </button>
         </header>
 
-        <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-4">
+        <div className="flex-auto min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-4">
           {tournamentContext && (
             <div className="px-3.5 py-2 rounded-xl bg-[#EFF6FF] border border-[#0095D9]/35 flex items-center gap-2 text-xs font-medium text-[#184285]">
               <Trophy className="w-3.5 h-3.5 text-[#0095D9] shrink-0" />

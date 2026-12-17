@@ -45,7 +45,7 @@ export const BrandSettingsModal: React.FC<BrandSettingsModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
       <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl w-full max-w-lg max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
         <div className="px-5 py-4 bg-[#184285] border-b border-[#0095D9]/50 flex items-center justify-between gap-3 shrink-0">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -69,7 +69,7 @@ export const BrandSettingsModal: React.FC<BrandSettingsModalProps> = ({
           </button>
         </div>
 
-        <div className="flex-1 min-h-0 p-4 sm:p-5 overflow-y-auto modal-scroll flex flex-col gap-5 text-xs">
+        <div className="flex-auto min-h-0 p-4 sm:p-5 overflow-y-auto modal-scroll flex flex-col gap-5 text-xs">
           {/* Live Export Header Preview */}
           <div className="rounded-xl overflow-hidden border border-[#E2E8F0]">
             <div className="px-4 py-3 bg-[#184285] border-b-2 border-[#0095D9] flex items-center justify-between gap-3">

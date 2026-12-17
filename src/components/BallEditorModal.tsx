@@ -392,7 +392,7 @@ export const BallEditorModal: React.FC<BallEditorModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/75 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label={mode === 'edit' ? 'Edit Ball' : 'Insert Ball'}
@@ -429,7 +429,7 @@ export const BallEditorModal: React.FC<BallEditorModalProps> = ({
         </header>
 
         {/* Crisp Light List Body */}
-        <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
+        <div className="flex-auto min-h-0 max-h-[calc(88dvh-3.5rem)] overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] block space-y-3.5">
           {/* Live Delivery Preview Banner */}
           <div className="bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between gap-3 text-xs">
             <div className="min-w-0">

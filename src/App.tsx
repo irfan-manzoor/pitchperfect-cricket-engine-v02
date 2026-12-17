@@ -662,7 +662,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-[100dvh] flex flex-col broadcast-canvas text-[#1E293B] overflow-x-clip">
+    <div className="min-h-[100dvh] flex flex-col broadcast-canvas text-[#1E293B]">
       {activeView !== 'quick_match' && (
         <TopBar
           activeView={activeView}

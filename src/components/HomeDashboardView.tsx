@@ -462,7 +462,7 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
   const showTeamsHub = hubTab === 'overview' || hubTab === 'teams';
 
   return (
-    <div className="min-h-[100dvh] flex flex-col bg-[#F4F6F9] text-[#1E293B] pb-24 md:pb-10 overflow-x-clip">
+    <div className="flex-1 flex flex-col bg-[#F4F6F9] text-[#1E293B] pb-24 md:pb-10">
       {/* Dedicated Top Header Bar (#184285) */}
       <header className="sticky top-0 z-30 bg-[#184285] text-white border-b border-[#12336B] shadow-sm pt-[env(safe-area-inset-top)]">
         <div className="max-w-[1440px] mx-auto h-14 px-3 sm:px-6 flex items-center justify-between sm:grid sm:grid-cols-[1fr_auto_1fr] gap-2">
@@ -582,7 +582,7 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
       {/* Mobile / Tablet Overflow Sheet */}
       {mobileHubMenuOpen && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label="Hub tools and settings"
@@ -611,7 +611,7 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col gap-2.5">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-3.5 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col gap-2.5">
               <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                 <button
                   type="button"

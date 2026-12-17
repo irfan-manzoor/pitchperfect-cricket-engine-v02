@@ -214,7 +214,7 @@ export const TeamPickerModal: React.FC<TeamPickerModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label={`Select Team ${side}`}
@@ -285,7 +285,7 @@ export const TeamPickerModal: React.FC<TeamPickerModalProps> = ({
         </div>
 
         {/* Body */}
-        <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
+        <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
           {tab === 'saved' ? (
             <>
               {/* Search Bar */}

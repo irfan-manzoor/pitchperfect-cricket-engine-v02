@@ -186,7 +186,7 @@ export const MatchSetupModal: React.FC<MatchSetupModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Match & App Settings"
@@ -218,7 +218,7 @@ export const MatchSetupModal: React.FC<MatchSetupModalProps> = ({
           </button>
         </header>
 
-        <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] flex flex-col gap-5 overflow-y-auto modal-scroll">
+        <div className="flex-auto min-h-0 max-h-[calc(88dvh-3.5rem)] p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] block space-y-5 overflow-y-auto modal-scroll">
           {/* Group 1: APP SETTINGS */}
           <section className="flex flex-col gap-1.5">
             <h3 className="text-[11px] font-bold uppercase tracking-wider text-[#64748B] px-1">

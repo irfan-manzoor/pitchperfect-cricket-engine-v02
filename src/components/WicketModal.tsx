@@ -440,7 +440,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Wicket Dismissal"
@@ -484,7 +484,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
         </header>
 
         {/* Daylight Scoresheet Body */}
-        <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
+        <div className="flex-auto min-h-0 max-h-[calc(88dvh-3.5rem)] overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] block space-y-3.5">
           {/* Free Hit Alert Banner */}
           {inn.isFreeHit && (
             <div className="px-3.5 py-2.5 rounded-xl bg-amber-50 border border-amber-300 flex items-start gap-2.5 text-xs text-amber-900">
@@ -541,7 +541,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
                 <div className="text-[10px] font-bold uppercase tracking-wider text-[#64748B] mb-1.5">
                   Bowler Credited
                 </div>
-                <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5">
+                <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
                   {BOWLER_DISMISSALS.map((dt) => {
                     const dtMeta = DISMISSAL_META[dt];
                     const blockedByFreeHit = inn.isFreeHit && !dtMeta.allowedOnFreeHit;
@@ -552,7 +552,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
                         type="button"
                         disabled={blockedByFreeHit}
                         onClick={() => handleSelectDismissal(dt)}
-                        className={`min-h-[42px] px-2 text-xs font-semibold rounded-lg border transition-colors cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed whitespace-nowrap ${
+                        className={`min-h-[38px] px-2 text-xs font-semibold rounded-lg border transition-colors cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed whitespace-nowrap ${
                           active
                             ? 'bg-[#184285] text-white border-[#184285] shadow-xs'
                             : 'bg-[#F8FAFC] text-[#1E293B] border-[#CBD5E1] hover:border-[#0095D9]'
@@ -567,7 +567,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
 
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-wider text-[#64748B] mb-1.5">
-                  Non-Bowler & Other Dismissals
+                  Non-Bowler &amp; Other Dismissals
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5">
                   {NON_BOWLER_DISMISSALS.map((dt) => {
@@ -578,7 +578,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
                         key={dt}
                         type="button"
                         onClick={() => handleSelectDismissal(dt)}
-                        className={`min-h-[42px] px-2 text-xs font-semibold rounded-lg border transition-colors cursor-pointer whitespace-nowrap ${
+                        className={`min-h-[38px] px-2 text-xs font-semibold rounded-lg border transition-colors cursor-pointer whitespace-nowrap ${
                           active
                             ? 'bg-[#184285] text-white border-[#184285] shadow-xs'
                             : 'bg-[#F8FAFC] text-[#1E293B] border-[#CBD5E1] hover:border-[#0095D9]'
@@ -757,7 +757,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
                     aria-label="Fielder or Wicketkeeper"
                     value={fielderId}
                     onChange={(e) => setFielderId(e.target.value)}
-                    className="h-11 flex-1 px-3 text-xs font-semibold text-[#1E293B] bg-[#F8FAFC] border border-[#CBD5E1] rounded-lg focus:outline-none focus:border-[#0095D9]"
+                    className="h-11 w-full sm:flex-1 min-w-0 px-3 text-xs font-semibold text-[#1E293B] bg-[#F8FAFC] border border-[#CBD5E1] rounded-lg focus:outline-none focus:border-[#0095D9]"
                   >
                     {wicketType !== 'stumped' && (
                       <option value="">
@@ -1006,7 +1006,7 @@ export const WicketModal: React.FC<WicketModalProps> = ({
                             handleQuickAddSubmit();
                           }
                         }}
-                        className="h-10 flex-1 px-3 text-xs font-medium bg-white border border-[#CBD5E1] rounded-lg text-[#1E293B] focus:outline-none focus:border-[#0095D9]"
+                        className="h-10 w-full sm:flex-1 min-w-0 px-3 text-xs font-medium bg-white border border-[#CBD5E1] rounded-lg text-[#1E293B] focus:outline-none focus:border-[#0095D9]"
                       />
                       <select
                         aria-label="New Player Role"
@@ -1049,6 +1049,25 @@ export const WicketModal: React.FC<WicketModalProps> = ({
               <span>{validation.warnings[0]}</span>
             </div>
           )}
+
+          {/* Bottom Action Row for One-Thumb Mobile Confirmation */}
+          <div className="pt-1 flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={onClose}
+              className="min-h-[44px] px-4 rounded-xl bg-white border border-[#CBD5E1] text-xs font-bold text-[#475569] hover:bg-[#F8FAFC] cursor-pointer"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              disabled={!validation.valid}
+              onClick={handleDone}
+              className="flex-1 min-h-[44px] px-4 rounded-xl bg-[#184285] hover:bg-[#256BB2] text-white text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer shadow-xs"
+            >
+              Confirm Wicket
+            </button>
+          </div>
         </div>
       </div>
     </div>

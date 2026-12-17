@@ -214,7 +214,7 @@ export const EventLogView: React.FC<EventLogViewProps> = ({
 
       {/* Table */}
       <div className="scoresheet-card overflow-hidden">
-        <div className="max-h-[580px] overflow-auto modal-scroll">
+        <div className="overflow-x-auto lg:max-h-[580px] lg:overflow-y-auto">
           <table className="w-full text-xs">
             <thead>
               <tr className="sticky top-0 z-10 bg-[#ECEFF3] border-b border-[#E2E8F0] text-[11px] font-bold uppercase tracking-wider text-[#475569]">
@@ -350,7 +350,7 @@ export const EventLogView: React.FC<EventLogViewProps> = ({
 
       {/* Raw Event JSON Modal */}
       {inspectEvent && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-xl w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-sm font-bold">
@@ -364,7 +364,7 @@ export const EventLogView: React.FC<EventLogViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <pre className="flex-1 min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] text-xs font-mono leading-relaxed text-[#1E293B] bg-[#F8FAFC] overflow-auto modal-scroll">
+            <pre className="flex-auto min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] text-xs font-mono leading-relaxed text-[#1E293B] bg-[#F8FAFC] overflow-auto modal-scroll">
               {JSON.stringify(inspectEvent, null, 2)}
             </pre>
           </div>
@@ -411,7 +411,7 @@ export const EventLogView: React.FC<EventLogViewProps> = ({
 
       {/* Delete Event Confirmation Modal */}
       {confirmDelete && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#E14B5A] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -425,7 +425,7 @@ export const EventLogView: React.FC<EventLogViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569] leading-relaxed">
                 Deleting this ball removes it from the immutable event log, re-indexes subsequent balls in Innings {confirmDelete.innings}, and recalculates downstream strike and totals. Undo remains available.
               </p>

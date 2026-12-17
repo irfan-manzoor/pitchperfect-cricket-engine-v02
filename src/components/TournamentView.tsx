@@ -1149,7 +1149,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
           Top {qualifyCount} qualify · Pts → NRR → H2H → Wins
         </span>
       </div>
-      <div className="overflow-x-auto modal-scroll">
+      <div className="overflow-x-auto">
         <table className="w-full text-sm border-collapse">
           <thead>
             <tr className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-bold uppercase tracking-wider text-[#475569]">
@@ -1341,7 +1341,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
       : null;
 
   return (
-    <div className="min-h-[100dvh] flex flex-col bg-[#F4F6F9] text-[#1E293B] pb-24 md:pb-12 overflow-x-clip">
+    <div className="flex-1 flex flex-col bg-[#F4F6F9] text-[#1E293B] pb-24 md:pb-12">
       {/* Tournament Top Header Bar (#184285): Back | [Tournament Name] + Sahir Lockup | + Match / Settings */}
       <header className="sticky top-0 z-30 bg-[#184285] text-white border-b border-[#12336B] shadow-sm pt-[env(safe-area-inset-top)]">
         <div className="max-w-[1440px] mx-auto h-14 px-2.5 sm:px-6 grid grid-cols-[auto_1fr_auto] items-center gap-2">
@@ -1874,7 +1874,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
                           Runs + Boundaries + Wickets + Maidens + Fielding + POTM (+25)
                         </span>
                       </div>
-                      <div className="overflow-x-auto modal-scroll">
+                      <div className="overflow-x-auto">
                         <table className="w-full text-sm border-collapse">
                           <thead>
                             <tr className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-bold uppercase tracking-wider text-[#475569]">
@@ -1974,7 +1974,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
       {/* TOURNAMENT SETTINGS & EXPORTS MODAL */}
       {showSettingsModal && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label="Tournament Settings and Exports"
@@ -1996,7 +1996,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3.5 text-xs">
+            <div className="flex-auto min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3.5 text-xs">
               {store.tournaments.length > 0 && activeTournament && (
                 <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                   <div className="px-4 py-2 bg-[#ECEFF3] text-[11px] font-bold uppercase tracking-wider text-[#475569]">
@@ -2098,7 +2098,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
       {/* ADD CUSTOM MATCH (+ MATCH) MODAL */}
       {showAddMatchModal && activeTournament && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label="Add Match to Tournament"
@@ -2129,7 +2129,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3 text-xs">
+            <div className="flex-auto min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3 text-xs">
               <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                 <label className="px-4 py-3 flex items-center justify-between gap-3">
                   <span className="font-semibold text-[#1E293B]">Team A</span>
@@ -2217,7 +2217,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
       {/* MANUAL KNOCKOUT OVERRIDE MODAL */}
       {overrideFixture && activeTournament && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label="Knockout Teams Override"
@@ -2248,7 +2248,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3 text-xs">
+            <div className="flex-auto min-h-0 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-3 text-xs">
               <div className="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden divide-y divide-[#E2E8F0]">
                 <div className="px-4 py-2 bg-[#ECEFF3] text-[11px] font-bold uppercase tracking-wider text-[#475569]">
                   Assign Teams Manually
@@ -2305,7 +2305,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
 
       {/* FIXTURE ANALYTICS, EXPORTS & EDITORIAL MODAL */}
       {inspectFixture && inspectComputed && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-[#F4F6F9] border border-[#E2E8F0] rounded-t-3xl sm:rounded-[14px] w-full max-w-4xl max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-4 sm:px-5 py-3.5 sm:py-4 bg-[#184285] text-white flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
@@ -2390,7 +2390,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
                 </button>
               </div>
             </div>
-            <div className="flex-1 min-h-0 p-4 sm:p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-5">
+            <div className="flex-auto min-h-0 p-4 sm:p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-5">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {[1, 2].map((n) => {
                   const inn = inspectComputed.inningsMap[n];
@@ -2454,7 +2454,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
 
       {/* TOSS & OPENERS LAUNCH MODAL */}
       {tossFixture && tossTeamA && tossTeamB && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-[14px] w-full max-w-lg max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-4 bg-[#184285] text-white flex items-center justify-between">
               <div className="flex items-center gap-2 min-w-0">
@@ -2472,7 +2472,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-4 text-xs bg-[#F4F6F9]">
+            <div className="flex-auto min-h-0 p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] overflow-y-auto modal-scroll flex flex-col gap-4 text-xs bg-[#F4F6F9]">
               <div className="bg-white border border-[#E2E8F0] rounded-xl p-3.5">
                 <div className="font-semibold text-[#475569] mb-2">
                   Toss Winner
@@ -2593,7 +2593,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
 
       {/* CREATE TOURNAMENT MODAL */}
       {showCreateModal && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-[#F4F6F9] border border-[#E2E8F0] rounded-t-3xl sm:rounded-[14px] w-full max-w-2xl max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-4 bg-[#184285] text-white flex items-center justify-between">
               <h2 className="font-display text-lg font-bold text-white">
@@ -2608,7 +2608,7 @@ export const TournamentView: React.FC<TournamentViewProps> = ({
               </button>
             </div>
 
-            <div className="flex-1 min-h-0 p-5 overflow-y-auto modal-scroll flex flex-col gap-5 text-xs">
+            <div className="flex-auto min-h-0 p-5 overflow-y-auto modal-scroll flex flex-col gap-5 text-xs">
               <div className="bg-white border border-[#E2E8F0] rounded-xl p-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <label className="flex flex-col gap-1.5">
                   <span className="font-semibold text-[#475569]">

@@ -268,7 +268,7 @@ export const ScoreStrip: React.FC<ScoreStripProps> = ({
       </section>
 
       {confirmResetOpen && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white border border-[#E2E8F0] rounded-t-3xl sm:rounded-2xl max-w-md w-full max-h-[88dvh] flex flex-col min-h-0 overflow-hidden shadow-2xl">
             <div className="shrink-0 px-5 py-3.5 bg-[#184285] text-white flex items-center justify-between">
               <h3 className="font-display text-base font-bold">
@@ -282,7 +282,7 @@ export const ScoreStrip: React.FC<ScoreStripProps> = ({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
+            <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col gap-4">
               <p className="text-xs text-[#475569] leading-relaxed">
                 This will clear the current ball-by-ball log ({match.totalEvents} recorded{' '}
                 {match.totalEvents === 1 ? 'delivery' : 'deliveries'}) and start a fresh match from 0.0 overs. You can still undo immediately afterward if needed.

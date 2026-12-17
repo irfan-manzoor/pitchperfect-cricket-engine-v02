@@ -183,7 +183,7 @@ export const LineupEditorModal: React.FC<LineupEditorModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
+      className="fixed inset-0 z-50 bg-slate-900/60 flex items-end sm:items-center justify-center p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Edit Team Lineups"
@@ -240,7 +240,7 @@ export const LineupEditorModal: React.FC<LineupEditorModalProps> = ({
         </div>
 
         {/* Lineup List */}
-        <div className="flex-1 min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
+        <div className="flex-auto min-h-0 overflow-y-auto modal-scroll p-3.5 sm:p-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex flex-col gap-3.5">
           <div className="bg-white border border-[#E2E8F0] rounded-xl divide-y divide-[#E2E8F0] overflow-visible shadow-xs">
             <div className="px-3.5 py-2 bg-[#ECEFF3] rounded-t-xl flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#475569]">
               <span>Playing XI Order</span>
@@ -255,11 +255,6 @@ export const LineupEditorModal: React.FC<LineupEditorModalProps> = ({
               return (
                 <div
                   key={p.id}
-                  draggable
-                  onDragStart={(e) => {
-                    setDragIndex(idx);
-                    e.dataTransfer.effectAllowed = 'move';
-                  }}
                   onDragOver={(e) => {
                     e.preventDefault();
                     if (dragOverIndex !== idx) setDragOverIndex(idx);
@@ -280,8 +275,13 @@ export const LineupEditorModal: React.FC<LineupEditorModalProps> = ({
                 >
                   <div className="flex items-center gap-2 min-w-0">
                     <span
+                      draggable
+                      onDragStart={(e) => {
+                        setDragIndex(idx);
+                        e.dataTransfer.effectAllowed = 'move';
+                      }}
                       title="Drag to reorder"
-                      className="w-6 h-8 flex items-center justify-center text-[#94A3B8] hover:text-[#184285] cursor-grab active:cursor-grabbing shrink-0"
+                      className="w-7 h-8 flex items-center justify-center text-[#94A3B8] hover:text-[#184285] cursor-grab active:cursor-grabbing shrink-0 touch-none"
                     >
                       <GripVertical className="w-4 h-4" />
                     </span>
